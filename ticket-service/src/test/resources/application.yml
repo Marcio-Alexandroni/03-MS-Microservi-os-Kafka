@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: ticket-service
+  cloud:
+    config:
+      enabled: false
+  jpa:
+    open-in-view: false
+  kafka:
+    bootstrap-servers: ${spring.embedded.kafka.brokers}
+    producer:
+      acks: all
+      properties:
+        "[max.block.ms]": 5000

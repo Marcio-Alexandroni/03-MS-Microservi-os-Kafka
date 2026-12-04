@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: financial-service
+  cloud:
+    config:
+      enabled: false
+  jpa:
+    open-in-view: false
+  kafka:
+    bootstrap-servers: ${spring.embedded.kafka.brokers}
+    consumer:
+      group-id: financial-service
+      auto-offset-reset: earliest

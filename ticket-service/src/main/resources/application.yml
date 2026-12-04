@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: ticket-service
+  config:
+    import: "configserver:${CONFIG_SERVER_URL:http://localhost:8888}"
+  cloud:
+    config:
+      fail-fast: true
+      retry:
+        initial-interval: 2000
+        multiplier: 1.5
+        max-interval: 5000
+        max-attempts: 30
